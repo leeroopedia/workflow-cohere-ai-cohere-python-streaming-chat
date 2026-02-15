@@ -1,0 +1,18 @@
+# Default configuration for Cohere Streaming Chat
+#
+# Copy this file and modify for your use case.
+# Values can be overridden via CLI arguments.
+
+# Model configuration
+model: "command-a-03-2025"
+
+# Generation parameters
+temperature: 0.3          # 0.0 = deterministic, 1.0 = maximum randomness
+max_tokens: null           # null = model default (max output limit)
+stop_sequences: []         # Strings that stop generation
+
+# Client configuration
+timeout: 300.0             # Request timeout in seconds (streaming needs longer)
+
+# Optional system prompt (null = no system prompt)
+system_prompt: null
